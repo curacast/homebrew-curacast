@@ -11,21 +11,21 @@
 class Curacast < Formula
   desc "Your media library as live TV: 24/7 channels for Plex, Jellyfin and Emby"
   homepage "https://curacast.tv"
-  version "2.14.4"
+  version "2.15.0"
   license :cannot_represent
 
   if Hardware::CPU.arm?
-    url "https://github.com/curacast/homebrew-curacast/releases/download/v2.14.4/curacast-2.14.4-darwin-arm64.tar.gz"
-    sha256 "a848b0b6b972ca886f71f52d5296913184d2aacdadccaff4baa3ef0a033d1b65"
+    url "https://github.com/curacast/homebrew-curacast/releases/download/v2.15.0/curacast-2.15.0-darwin-arm64.tar.gz"
+    sha256 "b8a1e279c132ba8f0f1cc961d4fc9512467ed83b3608c0009d54831095848691"
   else
-    url "https://github.com/curacast/homebrew-curacast/releases/download/v2.14.4/curacast-2.14.4-darwin-x64.tar.gz"
-    sha256 "e1adc566b1cec23fefd64bac330eb62a54b4fa24346b27fa39beada4b7ea9149"
+    url "https://github.com/curacast/homebrew-curacast/releases/download/v2.15.0/curacast-2.15.0-darwin-x64.tar.gz"
+    sha256 "9f8f721900df7173c797b77dfbd906414a36e307e88b6c86a3fadb39a5859012"
   end
 
   bottle do
-    root_url "https://github.com/curacast/homebrew-curacast/releases/download/v2.14.4"
-    sha256 cellar: :any_skip_relocation, arm64_big_sur: "82d4e2e92cff484b53162cf16f17c0258b026aa28153b917d43aa970597cb978"
-    sha256 cellar: :any_skip_relocation, big_sur:       "e3f99fce8772af46470bab6c31baee430777f088fb565662af415d4880c0c9fe"
+    root_url "https://github.com/curacast/homebrew-curacast/releases/download/v2.15.0"
+    sha256 cellar: :any_skip_relocation, arm64_big_sur: "d061b19e7f22ea1306c106f7cc2da507c9f5ec0fe5bfc3ffa2e02f589666e8ab"
+    sha256 cellar: :any_skip_relocation, big_sur:       "4911802d211f858fa4a3d997330f92f5c0ccfdc5bcc8cdc31e9e440aba28b4a4"
   end
 
   depends_on "ffmpeg"
